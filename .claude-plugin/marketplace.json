@@ -1,13 +1,14 @@
 {
   "name": "rentprog",
+  "metadata": { "description": "Official RentProg plugins for Claude Code, published by RentProg (rentprog.com)." },
   "owner": { "name": "RentProg", "url": "https://github.com/RentProg" },
   "plugins": [
     {
       "name": "rentprog",
       "source": "./",
-      "description": "Your RentProg rental-fleet data and actions for AI agents via MCP — CRM, fleet, money, staff — with per-area access levels and five ready-made skills.",
-      "version": "2.0.1",
-      "author": { "name": "RentProg" },
+      "description": "Official RentProg plugin: your rental-fleet data and actions for AI agents via MCP — CRM, fleet, money, staff — with sign-in through RentProg, per-area access levels and five ready-made skills.",
+      "version": "3.0.0",
+      "author": { "name": "RentProg", "url": "https://rentprog.com/en" },
       "homepage": "https://github.com/RentProg/rentprog-claude-plugin",
       "license": "MIT"
     }
