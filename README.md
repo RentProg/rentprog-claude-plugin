@@ -33,14 +33,7 @@ You connect with your own RentProg account (OAuth): no key to copy. The agent ac
 
 ## 1. Find your server address
 
-RentProg → your **Profile** → section **AI agent keys**. The hint at the top shows the connector name and the MCP server address for your company. It depends on where your company works:
-
-| Product | For companies in | MCP server address |
-| --- | --- | --- |
-| RentProg | Russia and CIS | `https://api.rentprog.ru/mcp` |
-| RentProg EU | Europe | `https://api.rentprog.com/mcp` |
-
-Use exactly the address from your profile: an account exists only in its own region, and signing in on the other one will not work.
+RentProg → your **Profile** → section **AI agent keys**. The hint at the top shows the connector name and the MCP server address for your company — RentProg picks the right one for your account. Copy it exactly as shown.
 
 ## 2. Install the plugin
 
