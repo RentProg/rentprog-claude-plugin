@@ -2,10 +2,7 @@
   "mcpServers": {
     "rentprog": {
       "type": "http",
-      "url": "${user_config.api_url}",
-      "headers": {
-        "Authorization": "Bearer ${user_config.api_token}"
-      }
+      "url": "${user_config.api_url}"
     }
   }
 }
